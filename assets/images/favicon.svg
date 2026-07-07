@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Adonay Michale">
+  <rect width="64" height="64" rx="14" fill="#0b0c10"/>
+  <polygon points="32,8 36,26 54,21 40,34 54,47 36,42 32,60 28,42 10,47 24,34 10,21 28,26" fill="#c9a24b"/>
+  <polygon points="32,15 34.5,27 47,23.5 35.5,31 47,38.5 34.5,35 32,47 29.5,35 17,38.5 28.5,31 17,23.5 29.5,27" fill="#3b6fd4" opacity="0.65"/>
+</svg>
