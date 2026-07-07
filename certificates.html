@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates — Adonay Michale</title>
+  <meta name="description" content="Verified certificates and achievements of Adonay Michale — searchable and filterable by category, with fullscreen preview and download." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="Adonay Michale home">
+        <span class="monogram">AM</span>
+        <span class="brand-name">Adonay Michale<small>Economics · AI · ESX</small></span>
+      </a>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="journey.html">Journey</a>
+          <a href="resume.html">Resume</a>
+          <a href="certificates.html" class="active">Certificates</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Certificates</span>
+        <h1>Credentials & achievements</h1>
+        <p>Every certificate is verified. Search, filter, open fullscreen, or download.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:var(--space-4);">
+      <div class="container">
+        <div class="cert-toolbar reveal">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="search" id="cert-search" placeholder="Search certificates or issuers…" aria-label="Search certificates" />
+          </div>
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="filter-chip active" data-filter="all">All</button>
+            <button class="filter-chip" data-filter="finance">Finance</button>
+            <button class="filter-chip" data-filter="technology">Technology</button>
+            <button class="filter-chip" data-filter="academics">Academics</button>
+          </div>
+        </div>
+
+        <div class="cert-grid" id="cert-grid">
+          <article class="cert-card reveal" data-title="ESX Introduction" data-issuer="Ethiopian Securities Exchange" data-category="finance">
+            <div class="cert-thumb zoomable" data-caption="ESX Introduction — Ethiopian Securities Exchange" data-type="image" data-full="assets/certificates/esx-intro.jpg">
+              <img src="assets/certificates/esx-intro.jpg" alt="ESX Introduction Certificate" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Finance</span>
+              <h3>ESX Introduction</h3>
+              <span class="issuer">Ethiopian Securities Exchange</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/esx-intro.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/esx-intro.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal d1" data-title="Python Basics" data-issuer="Online Academy" data-category="technology">
+            <div class="cert-thumb zoomable" data-caption="Python Basics — Online Academy" data-type="image" data-full="assets/certificates/python-basics.jpg">
+              <img src="assets/certificates/python-basics.jpg" alt="Python Basics Certificate" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Technology</span>
+              <h3>Python Basics</h3>
+              <span class="issuer">Online Academy</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/python-basics.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/python-basics.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal d2" data-title="AI Essentials" data-issuer="AI Institute" data-category="technology">
+            <div class="cert-thumb zoomable" data-caption="AI Essentials — AI Institute" data-type="image" data-full="assets/certificates/ai-essentials.jpg">
+              <img src="assets/certificates/ai-essentials.jpg" alt="AI Essentials Certificate" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Technology</span>
+              <h3>AI Essentials</h3>
+              <span class="issuer">AI Institute</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/ai-essentials.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/ai-essentials.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" data-title="Matriculation Certificate" data-issuer="Ministry of Education" data-category="academics">
+            <div class="cert-thumb zoomable" data-caption="Matriculation Certificate — Ministry of Education" data-type="image" data-full="assets/certificates/matriculation.jpg">
+              <img src="assets/certificates/matriculation.jpg" alt="Matriculation Certificate" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Academics</span>
+              <h3>Matriculation Certificate</h3>
+              <span class="issuer">Ministry of Education</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/matriculation.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/matriculation.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal d1" data-title="University Enrollment" data-issuer="Hawassa University" data-category="academics">
+            <div class="cert-thumb zoomable" data-caption="University Enrollment — Hawassa University" data-type="image" data-full="assets/certificates/enrollment.jpg">
+              <img src="assets/certificates/enrollment.jpg" alt="Hawassa University Enrollment" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Academics</span>
+              <h3>University Enrollment</h3>
+              <span class="issuer">Hawassa University</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/enrollment.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/enrollment.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal d2" data-title="Data Analysis with Python" data-issuer="Online Academy" data-category="technology">
+            <div class="cert-thumb zoomable" data-caption="Data Analysis with Python — Online Academy" data-type="image" data-full="assets/certificates/data-analysis.jpg">
+              <img src="assets/certificates/data-analysis.jpg" alt="Data Analysis with Python Certificate" data-fallback loading="lazy" />
+              <span class="cert-verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+            </div>
+            <div class="cert-body">
+              <span class="cat">Technology</span>
+              <h3>Data Analysis with Python</h3>
+              <span class="issuer">Online Academy</span>
+              <div class="cert-actions">
+                <button class="btn btn-outline" onclick="document.querySelector('[data-full=\'assets/certificates/data-analysis.jpg\']').click()">Fullscreen</button>
+                <a href="assets/certificates/data-analysis.pdf" class="btn btn-ghost" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <p class="empty-state" id="cert-empty" style="display:none;">No certificates match your search. Try a different term or filter.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand"><span class="monogram">AM</span><span class="brand-name">Adonay Michale<small>Economics · AI · ESX</small></span></a>
+          <p style="color:var(--muted);max-width:34ch;">Economics student, AI & FinTech innovator, and future ESX broker — documenting the journey as I grow.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">My Journey</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:Adonayldk23@gmail.com">Adonayldk23@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/AdonayMichale" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://t.me/Adonayldk" target="_blank" rel="noopener noreferrer">Telegram · @Adonayldk</a></li>
+            <li><a href="https://wa.me/251970270310" target="_blank" rel="noopener noreferrer">WhatsApp · +251 97 027 0310</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Adonay Michale. All rights reserved.</span>
+        <span>Crafted with care — a journey, not a résumé.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous">&#8249;</button>
+    <div id="lightbox-media"></div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <button class="lightbox-nav lightbox-next" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
